@@ -1,20 +1,31 @@
-# EHCOsystem Reader Reference
+EHCOsystem is EHCOnomics' implementation of **Instantiated AI**: an architecture in which identity, authority, state, source and memory standing, permissible range, evidence, release, and consequence are established as computational conditions around intelligence rather than delegated to model behavior alone.
 
-EHCOsystem is EHCOnomics' implementation of Instantiated AI. This reference is a practical guide to the public architecture, AI runtime-governance model, technical evidence, executable proof, and review routes published in this repository.
+This reference is the short public route for readers evaluating AI runtime governance, deterministic AI, AI assurance, model-independent governance, and reproducible technical evidence. The repository remains the canonical technical record; these pages explain how to navigate it.
 
-The repository remains the canonical technical record. These reference pages explain how to navigate it; where a claim matters, follow the linked repository record, evidence object, or verification route.
+## Five-minute orientation
 
-## Where to start
+1. **What is Instantiated AI?** Read the [canonical architecture definition](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/architecture/INSTANTIATED-AI.md).
+2. **How does EHCOsystem fit together?** Use [Architecture](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Architecture) for the Tier One Runtime, shared downstream components, and public system map.
+3. **What do the terms mean?** Use [Terminology](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Terminology) for standing, authority, source and memory standing, permissible range, evidence, consequence, withholding, continuity, and mutual computational proof.
+4. **How can I verify the public record?** Use [Proof and Verification](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Proof-and-Verification) and the canonical [`VERIFY.md`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/VERIFY.md) front door.
+5. **What was compared?** Use [Comparative Proof](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Comparative-Proof) for the frozen EHCO-vs-OPA protocol, fairness rules, official result, and reproduction route.
+6. **How do I challenge or inspect it more deeply?** Use [Diligence and Challenge](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Diligence-and-Challenge).
+7. **What has been published, and what is still pending?** Use [Publication History](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Publication-History).
 
-1. **[Terminology](Terminology)** — the small set of terms needed to read the public technical record accurately.
-2. **[Architecture](Architecture)** — how Instantiated AI, EHCOsystem, EHCO AI-OS, shared technologies, and downstream applications relate to one another.
-3. **[Proof and Verification](Proof-and-Verification)** — the difference between repository validation, executable proof, comparative proof, evidence, and independent reproduction.
-4. **[Comparative Proof](Comparative-Proof)** — the frozen EHCO-vs-OPA comparison protocol, fairness rules, and official result.
-5. **[Diligence and Challenge](Diligence-and-Challenge)** — routes for deeper technical review, corrections, security reports, and reproducibility challenges.
-6. **[Publication History](Publication-History)** — the dated proof and publication sequence, including what is established and what remains pending.
+## Canonical technical routes
 
-For direct verification of the current publication candidate, use:
+- [Instantiated AI](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/architecture/INSTANTIATED-AI.md)
+- [EHCOsystem Technology Estate](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/architecture/EHCO-TECHNOLOGY-ESTATE.md)
+- [Ecosystem Components and Runtime Relationships](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/architecture/ecosystem-components-and-participation.md)
+- [Public Claim Registry](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/assurance/PUBLIC-CLAIM-REGISTRY.json)
+- [Claim-to-Evidence Matrix](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/assurance/ECOSYSTEM-CLAIM-EVIDENCE-MATRIX.md)
+- [Public Verification](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/verification/README.md)
+- [Ecosystem Technical Diligence](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/ECOSYSTEM-DILIGENCE.md)
 
-https://github.com/EHCOnomics-Systems/EHCOsystem/blob/62a1872e312d2a3a9e75eb5de67d22171bc3d28f/VERIFY.md
+## Current publication state
 
-The GitHub Wiki mirrors the source-controlled reference for easier public navigation. The repository remains canonical, and the Wiki preserves the same claims, evidence boundaries, verification routes, and limitations.
+The accepted bounded Public Proof Kernel and the preregistered C1B comparison result are public. Independent external reproduction remains pending, and **Public Launch Baseline v1 has not been accepted**. The machine-readable candidate state is in [`PUBLIC_LAUNCH_BASELINE.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/PUBLIC_LAUNCH_BASELINE.json).
+
+The GitHub Wiki is a reader-facing projection of this source-controlled reference. If the Wiki and repository reference differ, the repository record and the evidence it routes to remain canonical.
+
+[Source projection: EHCOnomics-Systems/EHCOsystem PR #66 candidate 82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/reference/Home.md)
