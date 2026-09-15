@@ -3,13 +3,13 @@ This page records the public proof and publication sequence without treating lat
 ## Accepted bounded executable proof
 - Public Proof Kernel acceptance identity: `c208cb7cd002d016359f39aba1e3aef3f820befc`
 - Scope: bounded synthetic pre-intelligence gating proposition
-- Public route: [proof/public-kernel/v1/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/proof/public-kernel/v1/README.md)
+- Public route: [proof/public-kernel/v1/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/proof/public-kernel/v1/README.md)
 
 ## Public C1B preregistration
 - Protocol: `EHCO-C1B-OPA-PUBLIC-PROOF-COMPARISON-001` v1.0.0
 - Exact pre-result public identity: `8a1a05b4865eaefa716e77cbe669e819e7d6e5b3`
 - Frozen protocol manifest SHA-256: `440ae3a567f0d7db29a2c3348d0a7eb296ca5eece0b31a78fb9b58932efba357`
-- Public route: [`comparison/c1b/v1/manifest.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/comparison/c1b/v1/manifest.json)
+- Public route: [`comparison/c1b/v1/manifest.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/comparison/c1b/v1/manifest.json)
 
 ## Official C1B comparison
 - One-shot official run executed after public preregistration
@@ -19,14 +19,25 @@ This page records the public proof and publication sequence without treating lat
 - Omitted cases: 0
 - Run-failure cases: 0
 - Official rerun performed: false
-- Public result route: [comparison/c1b/v1/results/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/comparison/c1b/v1/results/README.md)
+- Public result route: [comparison/c1b/v1/results/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/comparison/c1b/v1/results/README.md)
 
-## Current public-launch candidate
-The repository is still in prelaunch qualification. The current machine-readable candidate state is published in [`PUBLIC_LAUNCH_BASELINE.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/PUBLIC_LAUNCH_BASELINE.json), and the canonical verification route begins at [`VERIFY.md`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/VERIFY.md).
+## Provider publication checkpoint
+- Registered/public tag: `v1.0.0-public`
+- Tag target: `666634a271b2254fdefa8076dcb8f960ff2e9e4b`
+- GitHub Release ID: `388874688`
+- Release title: `EHCOsystem Public Architecture and Evidence Baseline v1.0.0`
+- Published: `2026-09-15T04:51:05Z`
+- Draft: false
+- Prerelease: false
+- Manually uploaded assets: none
+
+The provider checkpoint is a public technical/evidence publication object. It is not deployment, Runtime realization, standing change, authority change, open-source conversion, proprietary-source distribution, or independent certification.
 
 ## Public Launch Baseline v1
-Not yet accepted. Independent external reproduction, final exact-candidate qualification, provider checkpoint identity, launch-baseline acceptance receipt, and end-to-end public-loop closure remain pending.
+Public Launch Baseline v1 is bound to the immutable provider checkpoint above. Authoritative acceptance state is the copy of [`EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json) established on canonical `main` through the governed ACCEPT lifecycle; a copy on a non-canonical branch or candidate commit does not itself originate acceptance.
 
-When Public Launch Baseline v1 is accepted, its publication checkpoint must bind the exact accepted Git identity, evidence and verification routes, Wiki/reference identity, citation identity, provider tag/Release identity, publication date, limitations, and proprietary-source boundary. Until then, no prelaunch candidate should be cited as the accepted launch baseline.
+Independent external reproduction remains `NOT_ESTABLISHED / OPTIONAL_SUPPLEMENTAL_EVIDENCE`, is not a blocking gate under the owner-amended SOW-10 standard, and is not represented as independent certification.
 
-[Source projection: EHCOnomics-Systems/EHCOsystem PR #66 candidate 82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/reference/Publication-History.md)
+The machine-readable baseline binding is [`PUBLIC_LAUNCH_BASELINE.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/PUBLIC_LAUNCH_BASELINE.json).
+
+[Source projection: EHCOnomics-Systems/EHCOsystem PR #70 candidate e471d57fd275efc977420b15079b97b0c36f0847](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/reference/Publication-History.md)
