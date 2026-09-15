@@ -3,13 +3,13 @@ This page records the public proof and publication sequence without treating lat
 ## Accepted bounded executable proof
 - Public Proof Kernel acceptance identity: `c208cb7cd002d016359f39aba1e3aef3f820befc`
 - Scope: bounded synthetic pre-intelligence gating proposition
-- Public route: [proof/public-kernel/v1/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/proof/public-kernel/v1/README.md)
+- Public route: [proof/public-kernel/v1/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/a34a18dbc75ad8d4efe90dc40ce24e3002404de7/proof/public-kernel/v1/README.md)
 
 ## Public C1B preregistration
 - Protocol: `EHCO-C1B-OPA-PUBLIC-PROOF-COMPARISON-001` v1.0.0
 - Exact pre-result public identity: `8a1a05b4865eaefa716e77cbe669e819e7d6e5b3`
 - Frozen protocol manifest SHA-256: `440ae3a567f0d7db29a2c3348d0a7eb296ca5eece0b31a78fb9b58932efba357`
-- Public route: [`comparison/c1b/v1/manifest.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/comparison/c1b/v1/manifest.json)
+- Public route: [`comparison/c1b/v1/manifest.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/a34a18dbc75ad8d4efe90dc40ce24e3002404de7/comparison/c1b/v1/manifest.json)
 
 ## Official C1B comparison
 - One-shot official run executed after public preregistration
@@ -19,7 +19,7 @@ This page records the public proof and publication sequence without treating lat
 - Omitted cases: 0
 - Run-failure cases: 0
 - Official rerun performed: false
-- Public result route: [comparison/c1b/v1/results/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/comparison/c1b/v1/results/README.md)
+- Public result route: [comparison/c1b/v1/results/](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/a34a18dbc75ad8d4efe90dc40ce24e3002404de7/comparison/c1b/v1/results/README.md)
 
 ## Provider publication checkpoint
 - Registered/public tag: `v1.0.0-public`
@@ -34,10 +34,13 @@ This page records the public proof and publication sequence without treating lat
 The provider checkpoint is a public technical/evidence publication object. It is not deployment, Runtime realization, standing change, authority change, open-source conversion, proprietary-source distribution, or independent certification.
 
 ## Public Launch Baseline v1
-Public Launch Baseline v1 is bound to the immutable provider checkpoint above. Authoritative acceptance state is the copy of [`EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json) established on canonical `main` through the governed ACCEPT lifecycle; a copy on a non-canonical branch or candidate commit does not itself originate acceptance.
+**Public Launch Baseline v1 is accepted** and is bound to the immutable provider checkpoint above. Authoritative acceptance state is the copy of [`EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/a34a18dbc75ad8d4efe90dc40ce24e3002404de7/EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json) established on canonical `main` through the governed ACCEPT lifecycle.
 
-Independent external reproduction remains `NOT_ESTABLISHED / OPTIONAL_SUPPLEMENTAL_EVIDENCE`, is not a blocking gate under the owner-amended SOW-10 standard, and is not represented as independent certification.
+## Optional external corroboration
+The public clean-environment reproduction route is available at [`reproduction/INDEPENDENT-REPRODUCTION.md`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/a34a18dbc75ad8d4efe90dc40ce24e3002404de7/reproduction/INDEPENDENT-REPRODUCTION.md). Baseline v1 does not include a third-party reproduction receipt, so no third-party certification or external corroboration is claimed. A qualifying later reproduction may augment the continuing evidence lineage as a separate supplemental evidence class; it is not an unresolved validation or launch requirement.
 
-The machine-readable baseline binding is [`PUBLIC_LAUNCH_BASELINE.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/PUBLIC_LAUNCH_BASELINE.json).
+Historical proof/comparison artifacts retain their exact event-time provenance. Earlier event-time wording about external reproduction does not supersede the current accepted Baseline v1 state or convert optional corroboration into a present blocking gate.
 
-[Source projection: EHCOnomics-Systems/EHCOsystem PR #70 candidate e471d57fd275efc977420b15079b97b0c36f0847](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/reference/Publication-History.md)
+The machine-readable baseline binding is [`PUBLIC_LAUNCH_BASELINE.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/a34a18dbc75ad8d4efe90dc40ce24e3002404de7/PUBLIC_LAUNCH_BASELINE.json).
+
+[Source projection: EHCOnomics-Systems/EHCOsystem PR #71 candidate a34a18dbc75ad8d4efe90dc40ce24e3002404de7](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/a34a18dbc75ad8d4efe90dc40ce24e3002404de7/reference/Publication-History.md)
