@@ -1,4 +1,4 @@
-A short glossary for terms used throughout the public technical record. For the full category definition and operating model, see [Instantiated AI](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/architecture/INSTANTIATED-AI.md).
+A short glossary for terms used throughout the public technical record. For the full category definition and operating model, see [Instantiated AI](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/architecture/INSTANTIATED-AI.md).
 
 ## Instantiated AI
 The architectural category in which intelligence operates inside explicit computational conditions for identity, authority, state, memory, source, permissible range, evidence, release, and consequence.
@@ -7,13 +7,13 @@ The architectural category in which intelligence operates inside explicit comput
 EHCOnomics' implementation of the Instantiated AI architecture across a governed technology estate.
 
 ## EHCO AI-OS
-The Tier One Runtime system identity of EHCOsystem. See the [accepted Runtime evidence route](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/runtime/README.md).
+The Tier One Runtime system identity of EHCOsystem. See the [accepted Runtime evidence route](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/runtime/README.md).
 
 ## INSTANTIATED_EHCO_RUNTIME
 The owner of Tier One Runtime authority and Runtime state. Public repository artifacts do not substitute for this authority domain.
 
 ## Computational standing
-The system-recognized condition under which a participant, source, memory, instruction, operation, or result is eligible to participate within a particular computation. See the [canonical architecture definition](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/architecture/INSTANTIATED-AI.md) and the [public claim registry](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/assurance/PUBLIC-CLAIM-REGISTRY.json).
+The system-recognized condition under which a participant, source, memory, instruction, operation, or result is eligible to participate within a particular computation. See the [canonical architecture definition](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/architecture/INSTANTIATED-AI.md) and the [public claim registry](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/assurance/PUBLIC-CLAIM-REGISTRY.json).
 
 ## Accepted standing 52/53
 The accepted numerical Runtime standing corridor under the EHCO standing framework. It is not a benchmark percentage, deployment percentage, component maturity percentage, or public-release percentage. The public claim registry carries the current public interpretation and evidence route.
@@ -43,7 +43,7 @@ The preservation of governed identity, state, source, memory, evidence, and rela
 A bounded proof relationship in which material proof-relevant conditions of a governed interaction can be established and correlated for the system/provider and the person or organization relying on it, subject to applicable authority, disclosure, privacy, evidence, and proprietary-custody boundaries.
 
 ## Public verifier
-Code that checks the public repository representation and intentionally public proof objects. Start with [`VERIFY.md`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/VERIFY.md) or [Public Verification](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/verification/README.md).
+Code that checks the public repository representation and intentionally public proof objects. Start with [`VERIFY.md`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/VERIFY.md) or [Public Verification](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/verification/README.md).
 
 ## Proprietary implementation
 Controlled implementation source and mechanics that have not been selected for public distribution.
@@ -52,6 +52,6 @@ Controlled implementation source and mechanics that have not been selected for p
 A bounded, intentionally public computation that lets an independent reviewer test a published proposition without receiving proprietary implementation source.
 
 ## Public Launch Baseline v1
-The exact public publication checkpoint that will be established only after the applicable launch gates pass. It has not yet been accepted while this repository remains a prelaunch candidate. Current candidate state is published in [`PUBLIC_LAUNCH_BASELINE.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/PUBLIC_LAUNCH_BASELINE.json).
+The versioned public technical/evidence publication baseline whose immutable provider checkpoint is tag `v1.0.0-public` at exact revision `666634a271b2254fdefa8076dcb8f960ff2e9e4b`, with GitHub Release ID `388874688` published on 2026-09-15. Authoritative acceptance state is the copy of [`EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json) established on canonical `main` through the governed ACCEPT lifecycle; a copy on a non-canonical branch or candidate commit does not itself originate acceptance. Independent external reproduction remains `NOT_ESTABLISHED / OPTIONAL_SUPPLEMENTAL_EVIDENCE` and is not independent certification. Current machine-readable baseline state is in [`PUBLIC_LAUNCH_BASELINE.json`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/PUBLIC_LAUNCH_BASELINE.json).
 
-[Source projection: EHCOnomics-Systems/EHCOsystem PR #66 candidate 82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/reference/Terminology.md)
+[Source projection: EHCOnomics-Systems/EHCOsystem PR #70 candidate e471d57fd275efc977420b15079b97b0c36f0847](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/e471d57fd275efc977420b15079b97b0c36f0847/reference/Terminology.md)
