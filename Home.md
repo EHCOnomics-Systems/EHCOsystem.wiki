@@ -1,4 +1,3 @@
-Welcome to the EHCOsystem wiki!
 # EHCOsystem Reader Reference
 
 EHCOsystem is EHCOnomics' implementation of Instantiated AI. This reference is a practical guide to the public architecture, AI runtime-governance model, technical evidence, executable proof, and review routes published in this repository.
