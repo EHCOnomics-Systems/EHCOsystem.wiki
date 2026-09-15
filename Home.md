@@ -7,10 +7,10 @@ This reference is the short public route for readers evaluating AI runtime gover
 1. **What is Instantiated AI?** Read the [canonical architecture definition](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/architecture/INSTANTIATED-AI.md).
 2. **How does EHCOsystem fit together?** Use [Architecture](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Architecture) for the Tier One Runtime, shared downstream components, and public system map.
 3. **What do the terms mean?** Use [Terminology](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Terminology) for standing, authority, source and memory standing, permissible range, evidence, consequence, withholding, continuity, and mutual computational proof.
-4. **How can I verify the public record?** Use [Proof and Verification](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Proof-and-Verification) and the canonical [`VERIFY.md`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/VERIFY.md) front door.
-5. **What was compared?** Use [Comparative Proof](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Comparative-Proof) for the frozen EHCO-vs-OPA protocol, fairness rules, official result, and reproduction route.
-6. **How do I challenge or inspect it more deeply?** Use [Diligence and Challenge](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Diligence-and-Challenge).
-7. **What has been published, and what is still pending?** Use [Publication History](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Publication-History).
+4. **How can I verify the public record?** Use [Proof and Verification](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Proof%E2%80%90and%E2%80%90Verification) and the canonical [`VERIFY.md`](https://github.com/EHCOnomics-Systems/EHCOsystem/blob/82b9aaf27d1bf8b40c3440f07089b9a47ba2fca1/VERIFY.md) front door.
+5. **What was compared?** Use [Comparative Proof](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Comparative%E2%80%90Proof) for the frozen EHCO-vs-OPA protocol, fairness rules, official result, and reproduction route.
+6. **How do I challenge or inspect it more deeply?** Use [Diligence and Challenge](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Diligence%E2%80%90and%E2%80%90Challenge).
+7. **What has been published, and what is still pending?** Use [Publication History](https://github.com/EHCOnomics-Systems/EHCOsystem/wiki/Publication%E2%80%90History).
 
 ## Canonical technical routes
 
